@@ -39,28 +39,26 @@ async def words_list(
     type: str = Query("")
 ):
     words, total = get_words(page, per_page, search, tier, type)
-    return templates.TemplateResponse("list.html", {
-        "request": request,
-        "words": words,
-        "total": total,
-        "page": page,
-        "per_page": per_page,
-        "search": search,
-        "tier": tier,
-        "type": type
-    })
+    return templates.TemplateResponse(request, "list.html", {
+    "words": words,
+    "total": total,
+    "page": page,
+    "per_page": per_page,
+    "search": search,
+    "tier": tier,
+    "type": type
+})
 
 # Word detail view
 @app.get("/word/{word_id}")
 async def word_detail(request: Request, word_id: int):
     word = get_word(word_id)
     prev_id, next_id = get_adjacent_words(word_id)
-    return templates.TemplateResponse("word.html", {
-        "request": request,
-        "word": word,
-        "prev_id": prev_id,
-        "next_id": next_id
-    })
+    return templates.TemplateResponse(request, "word.html", {
+    "word": word,
+    "prev_id": prev_id,
+    "next_id": next_id
+})
 
 # Save word data
 @app.post("/word/{word_id}/save")

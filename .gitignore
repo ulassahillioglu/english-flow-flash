@@ -1,0 +1,8 @@
+.aider*
+NewProject.md
+Project.md
+1words.json
+.venv
+.vscode
+__pycache__
+*.db

@@ -1,22 +1,9942 @@
 [
-  {"word": "comprehensive", "type": "adj", "tier": "B2"},
-  {"word": "compile", "type": "v", "tier": "C1"},
-  {"word": "compliance", "type": "n", "tier": "C1"},
-  {"word": "desirable", "type": "adj", "tier": "C1"},
-  {"word": "disclosure", "type": "n", "tier": "C1"},
-  {"word": "elaborate", "type": "adj", "tier": "B2"},
-  {"word": "acknowledge", "type": "v", "tier": "B2"},
-  {"word": "consequently", "type": "adv", "tier": "B2"},
-  {"word": "substantial", "type": "adj", "tier": "B2"},
-  {"word": "pursuant to", "type": "phrase", "tier": "C2"},
-  {"word": "ambiguous", "type": "adj", "tier": "C1"},
-  {"word": "criterion", "type": "n", "tier": "B2"},
-  {"word": "persist", "type": "v", "tier": "B2"},
-  {"word": "tentative", "type": "adj", "tier": "C1"},
-  {"word": "inherently", "type": "adv", "tier": "C1"},
-  {"word": "coherent", "type": "adj", "tier": "B2"},
-  {"word": "oversee", "type": "v", "tier": "B2"},
-  {"word": "discrepancy", "type": "n", "tier": "C1"},
-  {"word": "concise", "type": "adj", "tier": "B2"},
-  {"word": "nonetheless", "type": "adv", "tier": "C1"}
+  {
+    "word": "abolish",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "abortion",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "absence",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "absent",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "absorb",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "abstract",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "absurd",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "abundance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "abuse",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "academy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "accelerate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "accent",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "acceptance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "accessible",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "accidentally",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "accommodate",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "accomplish",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "accomplishment",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "accordance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "accordingly",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "accountability",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "accountable",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "accountant",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "accumulate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "accumulation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "accuracy",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "accurately",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "accusation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "accused",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "acid",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "acquisition",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "acre",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "activate",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "activation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "activist",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "acute",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "adaptation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "addiction",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "additionally",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "adequate",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "adequately",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "adhere",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "adjacent",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "adjust",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "adjustment",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "administer",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "administrative",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "administrator",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "admission",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "adolescent",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "adoption",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "adverse",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "advocate",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "aesthetic",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "affection",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "affordable",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "aftermath",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "aggression",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "agricultural",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "agriculture",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "aide",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "aids",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "albeit",
+    "type": "conj",
+    "tier": "C1"
+  },
+  {
+    "word": "alert",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "alien",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "align",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "alignment",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "alike",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "allegation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "allege",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "allegedly",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "alliance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "allocate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "allocation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "allowance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "ally",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "alongside",
+    "type": "prep",
+    "tier": "B2"
+  },
+  {
+    "word": "altogether",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "aluminium",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "amateur",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "ambassador",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "ambulance",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "amend",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "amendment",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "amid",
+    "type": "prep",
+    "tier": "C1"
+  },
+  {
+    "word": "amusing",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "analogy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "analyst",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "ancestor",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "anchor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "angel",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "animation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "annually",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "anonymous",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "anticipate",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "anxiety",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "apology",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "apparatus",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "appealing",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "appetite",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "applaud",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "applicable",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "applicant",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "appoint",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "appreciation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "appropriately",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "arbitrary",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "architectural",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "archive",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "arena",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "arguably",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "arm",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "array",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "arrow",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "articulate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "artwork",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "ash",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "aside",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "aspiration",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "aspire",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "assassination",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "assault",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "assemble",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "assembly",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "assert",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "assertion",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "asset",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "assign",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "assistance",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "assumption",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "assurance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "assure",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "astonishing",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "asylum",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "atrocity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "attachment",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "attain",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "attendance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "attorney",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "attribute",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "auction",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "audio",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "audit",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "authentic",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "authorize",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "auto",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "automatic",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "automatically",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "autonomy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "availability",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "await",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "awareness",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "awkward",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "backdrop",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "backing",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "backup",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "badge",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "bail",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "balanced",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "ballet",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "balloon",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "ballot",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "banner",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "bare",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "barely",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "bargain",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "barrel",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "basement",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "basket",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "bass",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "bat",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "battlefield",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "bay",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "beam",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "beast",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "behalf",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "beloved",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "bench",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "benchmark",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "beneath",
+    "type": "prep",
+    "tier": "C1"
+  },
+  {
+    "word": "beneficial",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "beneficiary",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "beside",
+    "type": "prep",
+    "tier": "B2"
+  },
+  {
+    "word": "besides",
+    "type": "prep",
+    "tier": "B2"
+  },
+  {
+    "word": "betray",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "bias",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "bid",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "bind",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "biography",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "biological",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "bishop",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "bizarre",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "blade",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "blanket",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "blast",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "bleed",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "blend",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "bless",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "blessing",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "blow",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "boast",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "bold",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "bombing",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "bonus",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "booking",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "boom",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "boost",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "bounce",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "bound",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "boundary",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "bow",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "breach",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "breakdown",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "breakthrough",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "breed",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "brick",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "briefly",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "broadband",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "broadcaster",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "broadly",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "browser",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "brutal",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "buck",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "buddy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "buffer",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "bug",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "bulk",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "burden",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "bureaucracy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "burial",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "burst",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "cabin",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "cabinet",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "calculation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "canal",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "candle",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "canvas",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "capability",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "capitalism",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "capitalist",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "carbon",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "cargo",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "carriage",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "carve",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "casino",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "casual",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "casualty",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "catalogue",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "cater",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "cattle",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "caution",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "cautious",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "cave",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "cease",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "cemetery",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "certainty",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "certificate",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "challenging",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "chamber",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "championship",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "chaos",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "characterize",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "charm",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "charming",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "charter",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "chase",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "cheek",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "cheer",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "choir",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "chop",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "chronic",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "chunk",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "circuit",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "circulate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "circulation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "citizenship",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "civic",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "civilian",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "civilization",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "clarify",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "clarity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "clash",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "classification",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "classify",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "clerk",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "cliff",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "cling",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "clinic",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "clinical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "clip",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "closure",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "cluster",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "coalition",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "coastal",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "cocktail",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "cognitive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "coincide",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "coincidence",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "collaborate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "collaboration",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "collective",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "collector",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "collision",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "colonial",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "colony",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "colourful",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "columnist",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "combat",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "comic",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "commander",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "commence",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "commentary",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "commentator",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "commerce",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "commissioner",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "commodity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "communist",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "companion",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "comparable",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "comparative",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "compassion",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "compel",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "compelling",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "compensate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "compensation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "competence",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "competent",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "compile",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "complement",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "completion",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "complexity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "compliance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "complication",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "comply",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "compose",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "composer",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "composition",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "compound",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "comprehensive",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "comprise",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "compromise",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "compulsory",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "compute",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "conceal",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "concede",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "conceive",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "conception",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "concession",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "concrete",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "condemn",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "confer",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "confess",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "confession",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "configuration",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "confine",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "confirmation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "confront",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "confrontation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "confusion",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "congratulate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "congregation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "congressional",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "conquer",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "conscience",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "consciousness",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "consecutive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "consensus",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "consent",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "consequently",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "conservation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "conserve",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "considerable",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "considerably",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "consistency",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "consistently",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "consolidate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "conspiracy",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "constituency",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "constitute",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "constitution",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "constitutional",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "constraint",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "consult",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "consultant",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "consultation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "consumption",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "contemplate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "contempt",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "contend",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "contender",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "content",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "contention",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "continually",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "contractor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "contradiction",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "contrary",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "contributor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "controversial",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "controversy",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "convenience",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "convention",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "conventional",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "conversion",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "convey",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "convict",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "conviction",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "convincing",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "cooperate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "cooperative",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "coordinate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "coordination",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "coordinator",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "cop",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "cope",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "copper",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "copyright",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "corporation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "correction",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "correlate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "correlation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "correspond",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "correspondence",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "correspondent",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "corresponding",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "corridor",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "corrupt",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "corruption",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "costly",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "councillor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "counselling",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "counsellor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "counter",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "counterpart",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "countless",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "coup",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "courtesy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "coverage",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "crack",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "craft",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "crawl",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "creativity",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "creator",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "credibility",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "credible",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "creep",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "critically",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "critique",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "crown",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "crude",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "cruise",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "crush",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "crystal",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "cue",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "cult",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "cultivate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "curiosity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "curious",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "curriculum",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "custody",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "cute",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "cutting",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "cynical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "dairy",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "dam",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "damaging",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "dare",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "darkness",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "database",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "dawn",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "deadline",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "deadly",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "dealer",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "debris",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "debut",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "decision-making",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "decisive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "deck",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "declaration",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "dedicated",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "dedication",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "deed",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "deem",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "default",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "defect",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "defender",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "defensive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "deficiency",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "deficit",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "defy",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "delegate",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "delegation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "delete",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "delicate",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "democracy",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "democratic",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "demon",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "demonstration",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "denial",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "denounce",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "dense",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "density",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "depart",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "dependence",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "dependent",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "depict",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "deploy",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "deployment",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "deposit",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "depression",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "deprive",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "deputy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "derive",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "descend",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "descent",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "designate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "desirable",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "desktop",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "desperately",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "destruction",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "destructive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "detain",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "detection",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "detention",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "deteriorate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "determination",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "devastate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "devil",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "devise",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "devote",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "diagnose",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "diagnosis",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "dictate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "dictator",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "differ",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "differentiate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "dignity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "dilemma",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "dimension",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "diminish",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "dip",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "diplomat",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "diplomatic",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "directory",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "disability",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "disabled",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "disagreement",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "disappoint",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "disappointment",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "disastrous",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "discard",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "discharge",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "disclose",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "disclosure",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "discourage",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "discourse",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "discretion",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "discrimination",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "dismissal",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "disorder",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "displace",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "disposal",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "dispose",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "dispute",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "disrupt",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "disruption",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "dissolve",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "distant",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "distinct",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "distinction",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "distinctive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "distinguish",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "distort",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "distract",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "distress",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "disturb",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "disturbing",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "dive",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "diverse",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "diversity",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "divert",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "divine",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "divorce",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "doctrine",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "documentation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "domain",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "dominance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "dominant",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "donation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "donor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "dose",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "dot",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "downtown",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "drain",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "dramatically",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "drift",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "driving",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "drought",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "drown",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "dual",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "dub",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "dull",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "dumb",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "dump",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "duo",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "duration",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "dynamic",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "eager",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "earnings",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "ease",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "echo",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "ecological",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "economics",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "economist",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "ecular",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "editorial",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "educator",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "effectiveness",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "efficiency",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "efficiently",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "ego",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "elaborate",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "elbow",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "electoral",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "electronics",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "elegant",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "elementary",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "elevate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "eligible",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "eliminate",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "elite",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "embark",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "embarrassment",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "embassy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "embed",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "embody",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "embrace",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "emergence",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "emission",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "emotionally",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "empire",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "empirical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "empower",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "enact",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "encompass",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "encouragement",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "encouraging",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "endeavour",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "endless",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "endorse",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "endorsement",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "endure",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "enforce",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "enforcement",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "engagement",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "engaging",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "enjoyable",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "enquire",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "enrich",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "enrol",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "ensue",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "enterprise",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "entertaining",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "enthusiast",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "entitle",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "entity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "entrepreneur",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "envelope",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "epidemic",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "equality",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "equation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "equip",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "equivalent",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "era",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "erect",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "erupt",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "escalate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "essence",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "essentially",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "establishment",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "eternal",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "ethic",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "ethnic",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "evacuate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "evaluation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "evident",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "evoke",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "evolution",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "evolutionary",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "evolve",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "exaggerate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "exceed",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "excellence",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "exception",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "exceptional",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "excess",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "excessive",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "exclude",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "exclusion",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "exclusive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "exclusively",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "execute",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "execution",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "exert",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "exhibit",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "exile",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "exit",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "exotic",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "expansion",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "expenditure",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "experimental",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "expertise",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "expire",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "explicit",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "explicitly",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "exploit",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "exploitation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "explosive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "exposure",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "extension",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "extensive",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "extensively",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "extract",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "extremist",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "fabric",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "fabulous",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "facilitate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "faction",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "faculty",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "fade",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "failed",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "fairness",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "fake",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "fame",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "fantasy",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "fare",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "fatal",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "fate",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "favourable",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "feat",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "federal",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "feminist",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "fever",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "fibre",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "fierce",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "film-maker",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "filter",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "fine",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "firearm",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "firefighter",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "firework",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "firm",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "firmly",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "fixture",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "flavour",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "flaw",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "flawed",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "flee",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "fleet",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "flesh",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "flexibility",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "flourish",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "fluid",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "fond",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "fool",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "footage",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "forbid",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "forecast",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "foreigner",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "forge",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "format",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "formation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "formerly",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "formula",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "formulate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "forth",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "forthcoming",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "fortunate",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "forum",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "fossil",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "foster",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "foundation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "founder",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "fraction",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "fragile",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "fragment",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "framework",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "franchise",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "frankly",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "fraud",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "freely",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "frequent",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "frustrated",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "frustrating",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "frustration",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "fulfil",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "full-time",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "functional",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "fundamentally",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "fundraising",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "funeral",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "furious",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "gallon",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "gambling",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "gaming",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "gathering",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "gay",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "gaze",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "gear",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "gender",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "gene",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "generic",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "genetic",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "genius",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "genocide",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "genuine",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "genuinely",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "gesture",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "gig",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "glance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "glimpse",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "globalization",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "globe",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "glorious",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "glory",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "golden",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "goodness",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "gorgeous",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "governance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "governor",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "grace",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "graphic",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "graphics",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "grasp",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "grave",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "gravity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "greatly",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "greenhouse",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "grid",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "grief",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "grin",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "grind",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "grip",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "grocery",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "gross",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "guerrilla",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "guidance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "guideline",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "guilt",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "gut",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "habitat",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "hail",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "halfway",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "halt",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "handful",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "handling",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "handy",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "harassment",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "harbour",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "hardware",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "harmony",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "harsh",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "harvest",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "hatred",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "haunt",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "hazard",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "headquarters",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "heal",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "healthcare",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "heighten",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "helmet",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "hence",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "herb",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "heritage",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "hidden",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "hierarchy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "high-profile",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "highway",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "hilarious",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "hint",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "hip",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "historian",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "homeland",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "homeless",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "honesty",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "hook",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "hopeful",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "hopefully",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "horizon",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "horn",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "hostage",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "hostile",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "hostility",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "humanitarian",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "humanity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "humble",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "hunger",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "hydrogen",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "hypothesis",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "icon",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "id",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "identical",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "identification",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "ideological",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "ideology",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "idiot",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "ignorance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "illusion",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "imagery",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "immense",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "immigration",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "imminent",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "immune",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "implement",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "implementation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "implication",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "imprison",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "imprisonment",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "inability",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "inadequate",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "inappropriate",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "incentive",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "incidence",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "inclined",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "inclusion",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "incorporate",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "incorrect",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "incur",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "independence",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "index",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "indication",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "indicator",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "indictment",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "indigenous",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "induce",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "indulge",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "inequality",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "inevitable",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "inevitably",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "infamous",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "infant",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "infect",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "infer",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "inflation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "inflict",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "influential",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "info",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "infrastructure",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "inhabitant",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "inherent",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "inherit",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "inhibit",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "initiate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "inject",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "injection",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "injustice",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "ink",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "inmate",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "innovation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "innovative",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "input",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "insert",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "insertion",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "insider",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "inspect",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "inspection",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "inspector",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "inspiration",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "installation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "instant",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "instantly",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "instinct",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "institutional",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "instruct",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "instrumental",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "insufficient",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "insult",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "intact",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "intake",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "integral",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "integrate",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "integrated",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "integration",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "integrity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "intellectual",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "intensify",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "intensity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "intensive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "intent",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "interact",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "interaction",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "interactive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "interface",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "interfere",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "interference",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "interim",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "interior",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "intermediate",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "interpretation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "interval",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "intervene",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "intervention",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "intimate",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "intriguing",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "invade",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "invasion",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "investigator",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "investor",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "invisible",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "invoke",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "involvement",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "ironic",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "ironically",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "irony",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "irrelevant",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "isolate",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "isolated",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "isolation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "jail",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "jet",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "joint",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "journalism",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "judicial",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "junction",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "jurisdiction",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "jury",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "just",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "justification",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "kidnap",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "kidney",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "kingdom",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "kit",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "lad",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "ladder",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "landing",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "landlord",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "landmark",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "lane",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "lap",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "large-scale",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "laser",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "lately",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "latter",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "lawn",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "lawsuit",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "layout",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "leaflet",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "leak",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "leap",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "legacy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "legend",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "legendary",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "legislation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "legislative",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "legislature",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "legitimate",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "lengthy",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "lens",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "lesbian",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "lesser",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "lethal",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "liable",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "liberal",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "liberation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "liberty",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "license",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "lifelong",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "lifetime",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "lighting",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "likelihood",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "likewise",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "limb",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "limitation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "line-up",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "linear",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "linger",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "listing",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "literacy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "literally",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "literary",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "litre",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "litter",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "liver",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "lobby",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "log",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "logic",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "logo",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "long-standing",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "long-time",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "loom",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "loop",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "lottery",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "loyal",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "loyalty",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "lyric",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "machinery",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "magical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "magistrate",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "magnetic",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "magnificent",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "magnitude",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "mainland",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "mainstream",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "maintenance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "make-up",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "making",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "mandate",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "mandatory",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "manifest",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "manipulate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "manipulation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "manufacture",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "manufacturing",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "manuscript",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "marathon",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "march",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "margin",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "marginal",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "marine",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "marker",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "marketplace",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "martial",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "mask",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "massacre",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "mate",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "mathematical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "mature",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "maximize",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "mayor",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "meaningful",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "meantime",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "mechanic",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "mechanical",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "mechanism",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "medal",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "medication",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "medieval",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "meditation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "melody",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "membership",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "memo",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "memoir",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "memorable",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "memorial",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "mentor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "merchant",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "mercy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "mere",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "merely",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "merge",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "merger",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "merit",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "metaphor",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "methodology",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "midst",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "migration",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "militant",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "militia",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "mill",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "miner",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "minimal",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "minimize",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "mining",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "ministry",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "minute",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "miracle",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "miserable",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "misery",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "misleading",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "missile",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "mob",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "mobility",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "mobilize",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "mode",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "moderate",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "modest",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "modification",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "momentum",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "monk",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "monopoly",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "monster",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "monthly",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "monument",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "morality",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "moreover",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "mortgage",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "mosque",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "motion",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "motivate",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "motivation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "motive",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "motorist",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "moving",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "municipal",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "mutual",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "myth",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "naked",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "namely",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "nasty",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "nationwide",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "naval",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "navigation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "nearby",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "necessity",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "neglect",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "negotiate",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "negotiation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "neighbouring",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "nest",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "net",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "neutral",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "newly",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "newsletter",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "niche",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "noble",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "nod",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "nominate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "nomination",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "nominee",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "non-profit",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "nonetheless",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "nonsense",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "noon",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "norm",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "notable",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "notably",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "notebook",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "notify",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "notorious",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "novel",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "novelist",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "nowadays",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "nursery",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "nursing",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "nutrition",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "obesity",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "objection",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "oblige",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "observer",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "obsess",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "obsession",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "obstacle",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "occasional",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "occupation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "occupy",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "occurrence",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "odds",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "offender",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "offering",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "offspring",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "ongoing",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "openly",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "opera",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "operational",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "operator",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "opt",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "optical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "optimism",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "optimistic",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "oral",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "orchestra",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "organic",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "organizational",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "orientation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "originate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "outbreak",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "outfit",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "outing",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "outlet",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "outlook",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "output",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "outrage",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "outsider",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "outstanding",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "overcome",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "overlook",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "overly",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "overnight",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "overseas",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "oversee",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "overturn",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "overwhelm",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "overwhelming",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "ownership",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "oxygen",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "packet",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "pad",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "palm",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "panic",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "parade",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "parallel",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "parameter",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "parental",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "parish",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "parliamentary",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "part-time",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "partial",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "partially",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "participation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "partnership",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "passing",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "passionate",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "passive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "password",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "pastor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "patch",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "patent",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "pathway",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "patience",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "patrol",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "patron",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "pause",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "peak",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "peasant",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "peculiar",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "peer",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "penalty",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "perceive",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "perception",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "permanently",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "persist",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "persistent",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "personnel",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "petition",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "philosopher",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "philosophical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "physician",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "pill",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "pioneer",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "pipeline",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "pirate",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "pit",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "pity",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "placement",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "plea",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "plead",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "pledge",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "plug",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "plunge",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "pole",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "poll",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "pond",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "pop",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "portfolio",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "portion",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "portray",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "post-war",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "postpone",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "potentially",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "practitioner",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "preach",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "precede",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "precedent",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "precious",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "precise",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "precisely",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "precision",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "predator",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "predecessor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "predictable",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "predominantly",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "preference",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "pregnancy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "prejudice",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "preliminary",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "premier",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "premise",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "premium",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "prescribe",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "prescription",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "presently",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "preservation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "preside",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "presidency",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "presidential",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "prestigious",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "presumably",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "presume",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "prevail",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "prevalence",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "prevention",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "prey",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "pride",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "primarily",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "principal",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "prior",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "privatization",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "privilege",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "probability",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "probable",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "probe",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "problematic",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "proceed",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "proceedings",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "proceeds",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "processing",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "processor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "proclaim",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "productive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "productivity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "profitable",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "profound",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "programming",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "progressive",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "prohibit",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "projection",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "prominent",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "promising",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "promotion",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "prompt",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "pronounced",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "propaganda",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "proportion",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "proposition",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "prosecute",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "prosecution",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "prosecutor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "prospective",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "prosperity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "protective",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "protein",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "protester",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "protocol",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "province",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "provincial",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "provision",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "provoke",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "psychiatric",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "psychological",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "publicity",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "publishing",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "pulse",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "pump",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "punch",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "punk",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "purely",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "pursuit",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "puzzle",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "query",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "quest",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "questionnaire",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "quota",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "racial",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "racism",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "racist",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "radar",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "radiation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "radical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "rage",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "raid",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "rail",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "rally",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "random",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "ranking",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "rape",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "rat",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "rating",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "ratio",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "rational",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "ray",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "readily",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "realization",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "realm",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "rear",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "reasonably",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "reasoning",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "reassure",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "rebel",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "rebellion",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "rebuild",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "receiver",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "recession",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "recipient",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "reckon",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "recognition",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "reconstruction",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "recount",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "recovery",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "recruit",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "recruitment",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "referee",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "referendum",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "reflection",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "reform",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "refuge",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "refugee",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "refusal",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "regain",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "regardless",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "regime",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "registration",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "regulate",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "regulator",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "regulatory",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "rehabilitation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "reign",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "reinforce",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "rejection",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "relevance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "reliability",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "relieve",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "relieved",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "reluctant",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "remainder",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "remains",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "remarkable",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "remarkably",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "remedy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "reminder",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "removal",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "render",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "renew",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "renowned",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "rental",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "replacement",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "reportedly",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "reporting",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "representation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "reproduce",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "reproduction",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "republic",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "resemble",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "reside",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "residence",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "residential",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "residue",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "resign",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "resignation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "resistance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "resolution",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "respective",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "respectively",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "restoration",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "restore",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "restraint",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "restrict",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "restriction",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "resume",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "retail",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "retirement",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "retreat",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "retrieve",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "revelation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "revenge",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "revenue",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "reverse",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "revision",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "revival",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "revive",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "revolutionary",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "rhetoric",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "ridiculous",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "rifle",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "riot",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "rip",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "risky",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "ritual",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "rival",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "rob",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "robbery",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "robust",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "rock",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "rocket",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "rod",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "romance",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "rose",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "rotate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "rotation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "roughly",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "ruin",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "ruling",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "rumour",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "sack",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "sacred",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "sacrifice",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "saint",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "sake",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "sanction",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "satisfaction",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "say",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "scandal",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "scare",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "scattered",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "scenario",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "sceptical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "scholar",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "scholarship",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "scope",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "scratch",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "screening",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "screw",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "scrutiny",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "seal",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "seeker",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "seemingly",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "segment",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "seize",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "seldom",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "selective",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "seminar",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "senator",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "sensation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "sensitivity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "sentiment",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "separation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "serial",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "set-up",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "settlement",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "settler",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "severely",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "sexuality",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "sexy",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "shareholder",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "shatter",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "shed",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "sheer",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "shipping",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "shocking",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "shoot",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "shore",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "short-term",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "shortage",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "shortly",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "shrink",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "shrug",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "sibling",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "sigh",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "signature",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "significance",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "simulate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "simulation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "simultaneously",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "sin",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "situated",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "sketch",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "skilled",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "skip",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "slam",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "slap",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "slavery",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "slogan",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "slot",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "smash",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "snap",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "so-called",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "soak",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "soar",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "socialist",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "sole",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "solely",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "solicitor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "solidarity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "solo",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "somehow",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "sometime",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "sophisticated",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "sound",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "sovereignty",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "spam",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "span",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "spare",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "spark",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "specialize",
+    "type": "v",
+    "tier": "B1"
+  },
+  {
+    "word": "specialized",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "specification",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "specify",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "specimen",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "spectacle",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "spectacular",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "spectator",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "spectrum",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "speculate",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "speculation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "spell",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "sphere",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "spice",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "spill",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "spin",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "spine",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "spite",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "spoil",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "spokesman",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "spokesperson",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "spokeswoman",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "sponsorship",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "sporting",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "spotlight",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "spouse",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "spy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "squad",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "squeeze",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "stab",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "stability",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "stabilize",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "stake",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "stall",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "stance",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "standing",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "stark",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "starve",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "statistical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "steadily",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "steam",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "steer",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "stem",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "stereotype",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "stimulate",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "stimulus",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "stir",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "storage",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "straightforward",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "strain",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "strand",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "strategic",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "strengthen",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "strictly",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "striking",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "strip",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "strive",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "stroke",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "structural",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "stumble",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "stunning",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "submission",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "subscriber",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "subscription",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "subsequent",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "subsequently",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "subsidy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "substantial",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "substantially",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "substitute",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "substitution",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "subtle",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "suburban",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "succession",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "successive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "successor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "suck",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "sue",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "suffering",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "sufficient",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "sufficiently",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "suicide",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "suite",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "summit",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "super",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "superb",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "superior",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "supervise",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "supervision",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "supervisor",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "supplement",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "supportive",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "supposedly",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "suppress",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "supreme",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "surge",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "surgeon",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "surgical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "surplus",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "surrender",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "surveillance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "survival",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "survivor",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "suspend",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "suspension",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "suspicion",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "suspicious",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "sustain",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "sustainable",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "swallow",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "swing",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "sword",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "symbolic",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "sympathetic",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "syndrome",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "synthesis",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "systematic",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "tackle",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "tactic",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "tactical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "tag",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "tap",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "taxpayer",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "technological",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "teens",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "temple",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "temporarily",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "tempt",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "tenant",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "tendency",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "tender",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "tension",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "tenure",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "terminal",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "terminate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "terms",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "terrain",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "terribly",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "terrific",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "terrify",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "territory",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "terror",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "terrorism",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "terrorist",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "testify",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "testimony",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "testing",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "textbook",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "texture",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "thankfully",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "theatrical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "theology",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "theoretical",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "therapist",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "thereafter",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "thereby",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "thesis",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "thorough",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "thoroughly",
+    "type": "adv",
+    "tier": "B2"
+  },
+  {
+    "word": "thought-provoking",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "thoughtful",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "thread",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "threshold",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "thrilled",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "thrive",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "thumb",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "tide",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "tighten",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "timber",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "timely",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "timing",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "tissue",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "tobacco",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "tolerance",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "tolerate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "toll",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "ton",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "tonne",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "top",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "torture",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "toss",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "total",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "tournament",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "toxic",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "trace",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "trademark",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "trading",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "tragedy",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "tragic",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "trail",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "trailer",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "trait",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "transaction",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "transcript",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "transformation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "transit",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "transmission",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "transmit",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "transparency",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "transparent",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "transportation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "trap",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "trauma",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "treasure",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "treaty",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "tremendous",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "tribal",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "tribe",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "tribunal",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "tribute",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "trigger",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "trillion",
+    "type": "number",
+    "tier": "B2"
+  },
+  {
+    "word": "trio",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "triumph",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "troop",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "trophy",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "troubled",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "trustee",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "tsunami",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "tuition",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "turnout",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "turnover",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "twist",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "ultimate",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "unacceptable",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "uncertainty",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "undergo",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "undergraduate",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "underlying",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "undermine",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "undertake",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "undoubtedly",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "unfold",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "unfortunate",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "unify",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "unite",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "unity",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "universal",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "unprecedented",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "unveil",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "upcoming",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "upgrade",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "uphold",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "urgent",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "usage",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "useless",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "utility",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "utilize",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "utterly",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "vacuum",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "vague",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "valid",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "validity",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "vanish",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "variable",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "variation",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "varied",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "vein",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "venture",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "verbal",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "verdict",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "verify",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "verse",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "versus",
+    "type": "prep",
+    "tier": "C1"
+  },
+  {
+    "word": "vertical",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "vessel",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "veteran",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "viable",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "vibrant",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "vice",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "vicious",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "viewpoint",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "villager",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "violate",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "violation",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "virtue",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "visa",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "visible",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "vocal",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "voluntary",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "voting",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "vow",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "vulnerability",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "vulnerable",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "wander",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "ward",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "warehouse",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "warfare",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "warming",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "warrant",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "warrior",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "weaken",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "weave",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "weed",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "weekly",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "weird",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "welfare",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "well",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "well-being",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "whatsoever",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "wheat",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "whereby",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "whilst",
+    "type": "conj",
+    "tier": "C1"
+  },
+  {
+    "word": "whip",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "whoever",
+    "type": "pron",
+    "tier": "B2"
+  },
+  {
+    "word": "wholly",
+    "type": "adv",
+    "tier": "C1"
+  },
+  {
+    "word": "widen",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "widespread",
+    "type": "adj",
+    "tier": "B2"
+  },
+  {
+    "word": "widow",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "width",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "willingness",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "wipe",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "wisdom",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "wit",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "withdraw",
+    "type": "v",
+    "tier": "B2"
+  },
+  {
+    "word": "withdrawal",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "workforce",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "workout",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "workplace",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "workshop",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "worm",
+    "type": "n",
+    "tier": "B2"
+  },
+  {
+    "word": "worship",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "worthwhile",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "worthy",
+    "type": "adj",
+    "tier": "C1"
+  },
+  {
+    "word": "yell",
+    "type": "v",
+    "tier": "C1"
+  },
+  {
+    "word": "yield",
+    "type": "n",
+    "tier": "C1"
+  },
+  {
+    "word": "youngster",
+    "type": "n",
+    "tier": "C1"
+  }
 ]
