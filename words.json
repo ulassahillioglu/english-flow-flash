@@ -1,0 +1,22 @@
+[
+  {"word": "comprehensive", "type": "adj", "tier": "B2"},
+  {"word": "compile", "type": "v", "tier": "C1"},
+  {"word": "compliance", "type": "n", "tier": "C1"},
+  {"word": "desirable", "type": "adj", "tier": "C1"},
+  {"word": "disclosure", "type": "n", "tier": "C1"},
+  {"word": "elaborate", "type": "adj", "tier": "B2"},
+  {"word": "acknowledge", "type": "v", "tier": "B2"},
+  {"word": "consequently", "type": "adv", "tier": "B2"},
+  {"word": "substantial", "type": "adj", "tier": "B2"},
+  {"word": "pursuant to", "type": "phrase", "tier": "C2"},
+  {"word": "ambiguous", "type": "adj", "tier": "C1"},
+  {"word": "criterion", "type": "n", "tier": "B2"},
+  {"word": "persist", "type": "v", "tier": "B2"},
+  {"word": "tentative", "type": "adj", "tier": "C1"},
+  {"word": "inherently", "type": "adv", "tier": "C1"},
+  {"word": "coherent", "type": "adj", "tier": "B2"},
+  {"word": "oversee", "type": "v", "tier": "B2"},
+  {"word": "discrepancy", "type": "n", "tier": "C1"},
+  {"word": "concise", "type": "adj", "tier": "B2"},
+  {"word": "nonetheless", "type": "adv", "tier": "C1"}
+]
