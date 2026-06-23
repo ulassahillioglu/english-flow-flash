@@ -184,11 +184,13 @@ tr:hover {
 /* Word card */
 .word-card {
     max-width: 480px;
+    width: 100%;
     margin: 32px auto;
     background: var(--color-surface);
     border-radius: 16px;
     padding: 32px;
     box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    overflow: hidden;
 }
 
 .word-top-bar {
@@ -239,11 +241,18 @@ tr:hover {
     margin-bottom: 24px;
     display: flex;
     justify-content: center;
+    width: 100%;
 }
 
 .mind-map svg {
-    width: 200px;
-    height: 200px;
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+}
+
+.mind-map svg text {
+    pointer-events: none;
+    user-select: none;
 }
 
 /* Collocation inputs */
@@ -251,10 +260,13 @@ tr:hover {
     display: flex;
     gap: 8px;
     margin-bottom: 16px;
+    width: 100%;
 }
 
 .collocation-inputs input {
     flex: 1;
+    min-width: 0;
+    width: 0;
     border: 1px solid var(--color-border);
     border-radius: 8px;
     padding: 8px 10px;
@@ -327,11 +339,30 @@ tr:hover {
         overflow-x: auto;
     }
     
+    .word-card {
+        padding: 16px;
+        margin: 16px;
+        width: auto;
+    }
+}
+
+@media (max-width: 480px) {
     .collocation-inputs {
         flex-direction: column;
     }
     
     .collocation-inputs input {
         width: 100%;
+    }
+    
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 8px 16px;
+        gap: 4px;
+    }
+    
+    body {
+        padding-top: 80px;
     }
 }

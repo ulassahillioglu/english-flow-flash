@@ -2,7 +2,11 @@
 
 {% block content %}
 <div class="word-card" data-prev="{{ prev_id or '' }}" data-next="{{ next_id or '' }}">
-    <div class="word-top-bar">
+    <div class="word-top-bar>
+        <a href="/words" class="full-list-link">FULL LIST</a>
+        <div class="nav-arrows">
+            {% if prev_id %}
+            <a href="/word-top-bar">
         <a href="/words" class="full-list-link">FULL LIST</a>
         <div class="nav-arrows">
             {% if prev_id %}
@@ -23,25 +27,34 @@
     </div>
 
     <div class="mind-map">
-        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;">
             <rect x="40" y="10" width="120" height="40" rx="8" fill="#f0f0f0" stroke="#ccc" stroke-width="1"/>
             <text x="100" y="35" text-anchor="middle" font-size="14" fill="#333">{{ word.word }}</text>
             
             <line x1="100" y1="50" x2="30" y2="120" stroke="#ccc" stroke-width="1"/>
-            <rect x="10" y="120" width="40" height="30" rx="4" fill="#f0f0f0" stroke="#ccc" stroke-width="1"/>
+            <rect id="svg-box-1" x="10" y="120" width="40" height="30" rx="4" fill="#f0f0f0" stroke="#ccc" stroke-width="1" style="cursor:pointer;"/>
+            <text id="svg-box-1-text" x="30" y="140" text-anchor="middle" font-size="8" fill="#333">
+                <tspan>{{ word.input1[:8] if word.input1 else '' }}</tspan>
+            </text>
             
             <line x1="100" y1="50" x2="100" y2="120" stroke="#ccc" stroke-width="1"/>
-            <rect x="80" y="120" width="40" height="30" rx="4" fill="#f0f0f0" stroke="#ccc" stroke-width="1"/>
+            <rect id="svg-box-2" x="80" y="120" width="40" height="30" rx="4" fill="#f0f0f0" stroke="#ccc" stroke-width="1" style="cursor:pointer;"/>
+            <text id="svg-box-2-text" x="100" y="140" text-anchor="middle" font-size="8" fill="#333">
+                <tspan>{{ word.input2[:8] if word.input2 else '' }}</tspan>
+            </text>
             
             <line x1="100" y1="50" x2="170" y2="120" stroke="#ccc" stroke-width="1"/>
-            <rect x="150" y="120" width="40" height="30" rx="4" fill="#f0f0f0" stroke="#ccc" stroke-width="1"/>
+            <rect id="svg-box-3" x="150" y="120" width="40" height="30" rx="4" fill="#f0f0f0" stroke="#ccc" stroke-width="1" style="cursor:pointer;"/>
+            <text id="svg-box-3-text" x="170" y="140" text-anchor="middle" font-size="8" fill="#333">
+                <tspan>{{ word.input3[:8] if word.input3 else '' }}</tspan>
+            </text>
         </svg>
     </div>
 
     <div class="collocation-inputs">
-        <input type="text" id="input1" placeholder="Collocation 1" value="{{ word.input1 or '' }}">
-        <input type="text" id="input2" placeholder="Collocation 2" value="{{ word.input2 or '' }}">
-        <input type="text" id="input3" placeholder="Collocation 3" value="{{ word.input3 or '' }}">
+        <input type="text" id="input1" placeholder="Collocation 1" value="{{ word.input1 or '' }}" style="min-width:0;">
+        <input type="text" id="input2" placeholder="Collocation 2" value="{{ word.input2 or '' }}" style="min-width:0;">
+        <input type="text" id="input3" placeholder="Collocation 3" value="{{ word.input3 or '' }}" style="min-width:0;">
     </div>
 
     <div class="notes-area">

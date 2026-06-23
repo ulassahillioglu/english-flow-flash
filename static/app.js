@@ -59,3 +59,33 @@ document.addEventListener('keydown', (e) => {
         el.addEventListener('change', () => el.closest('form').submit());
     }
 });
+
+// Real-time sync between inputs and SVG boxes
+const syncInputToSvg = (inputId, svgTextId) => {
+    const input = document.getElementById(inputId);
+    const svgText = document.getElementById(svgTextId);
+    if (input && svgText) {
+        input.addEventListener('input', (e) => {
+            svgText.textContent = e.target.value || '';
+        });
+    }
+};
+
+syncInputToSvg('input1', 'svg-box-1-text');
+syncInputToSvg('input2', 'svg-box-2-text');
+syncInputToSvg('input3', 'svg-box-3-text');
+
+// Click SVG box to focus corresponding input
+const svgBoxClick = (svgBoxId, inputId) => {
+    const svgBox = document.getElementById(svgBoxId);
+    const input = document.getElementById(inputId);
+    if (svgBox && input) {
+        svgBox.addEventListener('click', () => {
+            input.focus();
+        });
+    }
+};
+
+svgBoxClick('svg-box-1', 'input1');
+svgBoxClick('svg-box-2', 'input2');
+svgBoxClick('svg-box-3', 'input3');
