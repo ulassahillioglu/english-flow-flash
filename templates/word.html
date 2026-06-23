@@ -23,26 +23,29 @@
     </div>
 
     <div class="mind-map">
-        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;">
-            <rect x="40" y="10" width="120" height="40" rx="8" fill="#f0f0f0" stroke="#ccc" stroke-width="1"/>
-            <text x="100" y="35" text-anchor="middle" font-size="14" fill="#333">{{ word.word }}</text>
+        <svg viewBox="0 0 340 180" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;">
+            <rect x="110" y="10" width="120" height="40" rx="8" fill="#f0f0f0" stroke="#ccc" stroke-width="1"/>
+            <text x="170" y="35" text-anchor="middle" font-size="14" fill="#333">{{ word.word }}</text>
             
-            <line x1="100" y1="50" x2="30" y2="120" stroke="#ccc" stroke-width="1"/>
-            <rect id="svg-box-1" x="10" y="120" width="40" height="30" rx="4" fill="#f0f0f0" stroke="#ccc" stroke-width="1" style="cursor:pointer;"/>
-            <text id="svg-box-1-text" x="30" y="140" text-anchor="middle" font-size="8" fill="#333">
-                <tspan>{{ word.input1[:8] if word.input1 else '' }}</tspan>
+            <line x1="170" y1="50" x2="60" y2="110" stroke="#ccc" stroke-width="1"/>
+            <rect id="svg-box-1" x="20" y="110" width="80" height="35" rx="6" fill="#f0f0f0" stroke="#ccc" stroke-width="1" style="cursor:pointer;"/>
+            <text id="svg-box-1-text" x="60" y="132" text-anchor="middle" font-size="11" fill="#333">
+                <tspan>{{ word.input1[:10] if word.input1 else '' }}</tspan>
             </text>
             
-            <line x1="100" y1="50" x2="100" y2="120" stroke="#ccc" stroke-width="1"/>
-            <rect id="svg-box-2" x="80" y="120" width="40" height="30" rx="4" fill="#f0f0f0" stroke="#ccc" stroke-width="1" style="cursor:pointer;"/>
-            <text id="svg-box-2-text" x="100" y="140" text-anchor="middle" font-size="8" fill="#333">
-                <tspan>{{ word.input2[:8] if word.input2 else '' }}</tspan>
+            <line x1="170" y1="50" x2="170" y2="110" stroke="#ccc" stroke-width="1"/>
+            <rect id="svg-box-2" x="130" y="110" width="80" height="35" rx="6" fill="#f0f0f0" stroke="#ccc" stroke-width="1" style="cursor:pointer;"/>
+            <text id="svg-box-2-text" x="170" y="132" text-anchor="middle" font-size="11" fill="#333">
+                <tspan>{{ word.input2[:10] if word.input2 else '' }}</tspan>
             </text>
             
-            <line x1="100" y1="50" x2="170" y2="120" stroke="#ccc" stroke-width="1"/>
-            <rect id="svg-box-3" x="150" y="120" width="40" height="30" rx="4" fill="#f0f0f0" stroke="#ccc" stroke-width="1" style="cursor:pointer;"/>
-            <text id="svg-box-3-text" x="170" y="140" text-anchor="middle" font-size="8" fill="#333">
-                <tspan>{{ word.input3[:8] if word.input3 else '' }}</tspan>
+            <line x2 else '' }}</tspan>
+            </text>
+            
+            <line x1="170" y1="50" x2="280" y2="110" stroke="#ccc" stroke-width="1"/>
+            <rect id="svg-box-3" x="240" y="110" width="80" height="35" rx="6" fill="#f0f0f0" stroke="#ccc" stroke-width="1" style="cursor:pointer;"/>
+            <text id="svg-box-3-text" x="280" y="132" text-anchor="middle" font-size="11" fill="#333">
+                <tspan>{{ word.input3[:10] if word.input3 else '' }}</tspan>
             </text>
         </svg>
     </div>
