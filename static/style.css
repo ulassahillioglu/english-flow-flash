@@ -211,9 +211,9 @@ tr:hover {
 }
 
 .arrow-btn {
-    width: 44px;
-    height: 44px;
-    border: 1px solid var(--color-border);
+    width: 52px;
+    height: 52px;
+    border: 2px solid var(--color-border);
     border-radius: 50%;
     background: white;
     display: inline-flex;
@@ -221,13 +221,13 @@ tr:hover {
     justify-content: center;
     text-decoration: none;
     color: var(--color-text-primary);
-    font-size: 18px;
+    font-size: 22px;
 }
 
 .word-header h1 {
-    font-size: 24px;
+    font-size: 30px;
     font-weight: bold;
-    margin-bottom: 8px;
+    margin-bottom: 12px;
 }
 
 .word-meta {
@@ -267,10 +267,10 @@ tr:hover {
 }
 
 .collocation-list li {
-    font-size: 13px;
+    font-size: 15px;
     color: var(--color-text-secondary);
-    padding: 4px 0;
-    line-height: 1.4;
+    padding: 6px 0;
+    line-height: 1.5;
 }
 
 .collocation-list li strong {
@@ -289,11 +289,12 @@ tr:hover {
 
 .notes-area textarea {
     width: 100%;
-    min-height: 80px;
-    border: 1px solid var(--color-border);
-    border-radius: 8px;
-    padding: 10px;
+    min-height: 120px;
+    border: 2px solid var(--color-border);
+    border-radius: 10px;
+    padding: 12px;
     font-family: var(--font);
+    font-size: 15px;
     resize: vertical;
 }
 
