@@ -183,7 +183,7 @@ tr:hover {
 
 /* Word card */
 .word-card {
-    max-width: 480px;
+    max-width: 560px;
     width: 100%;
     margin: 32px auto;
     background: var(--color-surface);
@@ -246,7 +246,7 @@ tr:hover {
 
 .mind-map svg {
     width: 100%;
-    max-width: 200px;
+    max-width: 420px;
     height: auto;
 }
 
