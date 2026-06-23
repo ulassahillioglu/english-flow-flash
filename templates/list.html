@@ -61,13 +61,13 @@
     <span>Showing {{ (page - 1) * per_page + 1 }}–{{ min(page * per_page, total) }} of {{ total }} words</span>
     <div class="pagination-buttons">
         {% if page > 1 %}
-        <a href="/words?page={{ page - 1 }}&per_page={{ per_page }}&search={{ search }}&tier={{ tier }}&type={{ type }}">Previous</a>
+        <a href="/words?page={{ page - 1 }}&amp;per_page={{ per_page }}&amp;search={{ search }}&amp;tier={{ tier }}&amp;type={{ type }}">Previous</a>
         {% else %}
         <span class="disabled">Previous</span>
         {% endif %}
         <span>Page {{ page }}</span>
         {% if page * per_page < total %}
-        <a href="/words?page={{ page + 1 }}&per_page={{ per_page }}&search={{ search }}&tier={{ tier }}&type={{ type }}">Next</a>
+        <a href="/words?page={{ page + 1 }}&amp;per_page={{ per_page }}&amp;search={{ search }}&amp;tier={{ tier }}&amp;type={{ type }}">Next</a>
         {% else %}
         <span class="disabled">Next</span>
         {% endif %}
