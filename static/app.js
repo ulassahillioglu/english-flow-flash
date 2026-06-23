@@ -60,32 +60,35 @@ document.addEventListener('keydown', (e) => {
     }
 });
 
-// Real-time sync between inputs and SVG boxes
-const syncInputToSvg = (inputId, svgTextId) => {
-    const input = document.getElementById(inputId);
-    const svgText = document.getElementById(svgTextId);
-    if (input && svgText) {
-        input.addEventListener('input', (e) => {
-            svgText.textContent = e.target.value || '';
-        });
+// Real-time sync between foreignObject inputs and usage list items
+const updateUsageList = () => {
+    const wordText = document.getElementById('word-text');
+    if (!wordText) return;
+    const word = wordText.textContent;
+
+    for (let i = 1; i <= 3; i++) {
+        const input = document.getElementById(`input${i}`);
+        const usageItem = document.getElementById(`usage-${i}`);
+        const usageText = document.getElementById(`usage-${i}-text`);
+        if (input && usageItem && usageText) {
+            const val = input.value.trim();
+            if (val) {
+                usageItem.classList.remove('hidden');
+                usageText.textContent = val;
+            } else {
+                usageItem.classList.add('hidden');
+                usageText.textContent = '';
+            }
+        }
     }
 };
 
-syncInputToSvg('input1', 'svg-box-1-text');
-syncInputToSvg('input2', 'svg-box-2-text');
-syncInputToSvg('input3', 'svg-box-3-text');
-
-// Click SVG box to focus corresponding input
-const svgBoxClick = (svgBoxId, inputId) => {
-    const svgBox = document.getElementById(svgBoxId);
-    const input = document.getElementById(inputId);
-    if (svgBox && input) {
-        svgBox.addEventListener('click', () => {
-            input.focus();
-        });
+['input1', 'input2', 'input3'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) {
+        el.addEventListener('input', updateUsageList);
     }
-};
+});
 
-svgBoxClick('svg-box-1', 'input1');
-svgBoxClick('svg-box-2', 'input2');
-svgBoxClick('svg-box-3', 'input3');
+// Initial sync on page load
+document.addEventListener('DOMContentLoaded', updateUsageList);

@@ -255,22 +255,31 @@ tr:hover {
     user-select: none;
 }
 
-/* Collocation inputs */
-.collocation-inputs {
-    display: flex;
-    gap: 8px;
+/* Collocation list */
+.collocation-list {
     margin-bottom: 16px;
-    width: 100%;
 }
 
-.collocation-inputs input {
-    flex: 1;
-    min-width: 0;
-    width: 0;
-    border: 1px solid var(--color-border);
-    border-radius: 8px;
-    padding: 8px 10px;
-    font-size: 14px;
+.collocation-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.collocation-list li {
+    font-size: 13px;
+    color: var(--color-text-secondary);
+    padding: 4px 0;
+    line-height: 1.4;
+}
+
+.collocation-list li strong {
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.collocation-list li.hidden {
+    display: none;
 }
 
 /* Notes area */
@@ -347,14 +356,6 @@ tr:hover {
 }
 
 @media (max-width: 480px) {
-    .collocation-inputs {
-        flex-direction: column;
-    }
-    
-    .collocation-inputs input {
-        width: 100%;
-    }
-    
     nav {
         flex-direction: column;
         height: auto;
