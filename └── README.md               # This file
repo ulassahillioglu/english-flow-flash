@@ -1,0 +1,47 @@
+
+## Setup
+
+1. **Create a virtual environment** (recommended):
+   ```bash
+   python -m venv venv
+   source venv/bin/activate   # On Windows: venv\Scripts\activate
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Seed the database** (creates `data/words.db` and populates it):
+   ```bash
+   python seed.py
+   ```
+
+4. **Run the server**:
+   ```bash
+   uvicorn main:app --host 0.0.0.0 --port 8000
+   ```
+
+5. **Open in your browser**:
+   ```
+   http://localhost:8000
+   ```
+
+## How to Use
+
+1. **Browse the list** — Filter by search term, CEFR tier, or word type
+2. **Select a word** — Click any word to open its detail page
+3. **Add collocations** — Type common word partners into the three mind map boxes (e.g., for "conduct": "conduct research", "conduct an experiment", "conduct a survey")
+4. **See usage list** — Below the map, a live list shows your collocations in context
+5. **Add notes** — Write an example sentence or any notes
+6. **Save** — Click "RECORD" to persist your work; the word is marked as completed
+7. **Navigate** — Use ← / → arrow keys or the buttons to move between words
+8. **Clear** — Click "Clear data" to reset a word's collocations and notes
+
+## Data
+
+The project ships with a `words.json` file containing approximately 2000 English words at B2–C1 levels, covering adjectives, adverbs, verbs, nouns, phrases, and idioms. You can extend this file with your own word list.
+
+## License
+
+MIT — free to use, modify, and share.
