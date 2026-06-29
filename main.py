@@ -7,7 +7,7 @@ from fastapi import FastAPI, Request, Query
 from fastapi.responses import RedirectResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
-from database import init_db, get_words, get_word, get_adjacent_words, save_word_data, clear_word_data
+from database import init_db, get_words, get_word, get_adjacent_words, save_word_data, clear_word_data,get_completed_words
 import json
 
 app = FastAPI()
@@ -49,6 +49,22 @@ async def words_list(
     "type": type
 })
 
+@app.get("/completed")
+async def completed_list(
+    request: Request,
+    page: int = Query(1, ge=1),
+    per_page: int = Query(50, ge=1, le=100)
+):
+    words, total = get_completed_words(page, per_page)
+    return templates.TemplateResponse(request, "completed.html", {
+        "words": words,
+        "total": total,
+        "page": page,
+        "per_page": per_page,
+        "search": "",
+        "tier": "",
+        "type": ""
+    })
 # Word detail view
 @app.get("/word/{word_id}")
 async def word_detail(request: Request, word_id: int):
@@ -77,4 +93,10 @@ async def clear_word(request: Request, word_id: int):
 @app.get("/api/words")
 async def api_words():
     words, _ = get_words(1, 1000, "", "", "")
+    return [dict(w) for w in words]
+
+#API endpoitn
+@app.get("/api/completed")
+async def completed_words():
+    words, _ = get_completed_words(1, 500)
     return [dict(w) for w in words]

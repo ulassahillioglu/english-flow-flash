@@ -102,3 +102,23 @@ def clear_word_data(word_id):
     conn.execute('UPDATE words SET completed = 0 WHERE id = ?', (word_id,))
     conn.commit()
     conn.close()
+
+def get_completed_words(page, per_page):
+    conn = get_db()
+    
+    total = conn.execute(
+        'SELECT COUNT(*) FROM words WHERE completed = 1'
+    ).fetchone()[0]
+    
+    rows = conn.execute(
+        '''SELECT w.*, wd.input1, wd.input2, wd.input3, wd.notes
+           FROM words w 
+           LEFT JOIN word_data wd ON w.id = wd.word_id 
+           WHERE w.completed = 1
+           ORDER BY w.id
+           LIMIT ? OFFSET ?''',
+        (per_page, (page - 1) * per_page)
+    ).fetchall()
+    
+    conn.close()
+    return rows, total

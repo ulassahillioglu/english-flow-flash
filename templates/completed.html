@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="greeting-banner">
+    Hey word lover! Ready to boost your vocabulary?
+</div>
+
+<div class="filter-bar">
+    <form action="/words" method="get">
+        <input type="text" name="search" placeholder="Search words..." value="{{ search }}">
+        <select name="tier" id="tier-filter">
+            <option value="">All tiers</option>
+            <option value="A1" {% if tier == 'A1' %}selected{% endif %}>A1</option>
+            <option value="A2" {% if tier == 'A2' %}selected{% endif %}>A2</option>
+            <option value="B1" {% if tier == 'B1' %}selected{% endif %}>B1</option>
+            <option value="B2" {% if tier == 'B2' %}selected{% endif %}>B2</option>
+            <option value="C1" {% if tier == 'C1' %}selected{% endif %}>C1</option>
+            <option value="C2" {% if tier == 'C2' %}selected{% endif %}>C2</option>
+        </select>
+        <select name="type" id="type-filter">
+            <option value="">All types</option>
+            <option value="adj" {% if type == 'adj' %}selected{% endif %}>adj</option>
+            <option value="adv" {% if type == 'adv' %}selected{% endif %}>adv</option>
+            <option value="v" {% if type == 'v' %}selected{% endif %}>v</option>
+            <option value="n" {% if type == 'n' %}selected{% endif %}>n</option>
+            <option value="phrase" {% if type == 'phrase' %}selected{% endif %}>phrase</option>
+            <option value="idiom" {% if type == 'idiom' %}selected{% endif %}>idiom</option>
+        </select>
+        <button type="submit">Filter</button>
+    </form>
+</div>
+
+<div class="table-wrapper">
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Word</th>
+                <th>Type</th>
+                <th>Tier</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for word in words %}
+            <tr class="{% if word.completed %}row--completed{% endif %}">
+                <td>{{ loop.index + (page - 1) * per_page }}</td>
+                <td><a href="/word/{{ word.id }}">{{ word.word }}</a></td>
+                <td><span class="badge-type">{{ word.type }}</span></td>
+                <td>
+                    <span class="badge-tier {% if word.tier in ['B2', 'C1', 'C2'] %}badge-tier--high{% endif %}">{{ word.tier }}</span>
+                </td>
+                <td>{% if word.completed %}<span class="status-done">✓ Done</span>{% endif %}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+<div class="pagination">
+    <span>Showing {{ (page - 1) * per_page + 1 }}–{{ page * per_page if page * per_page < total else total }} of {{ total }} words</span>
+    <div class="pagination-buttons">
+        {% if page > 1 %}
+        <a href="/words?page={{ page - 1 }}&amp;per_page={{ per_page }}&amp;search={{ search }}&amp;tier={{ tier }}&amp;type={{ type }}">Previous</a>
+        {% else %}
+        <span class="disabled">Previous</span>
+        {% endif %}
+        <span>Page {{ page }}</span>
+        {% if page * per_page < total %}
+        <a href="/words?page={{ page + 1 }}&amp;per_page={{ per_page }}&amp;search={{ search }}&amp;tier={{ tier }}&amp;type={{ type }}">Next</a>
+        {% else %}
+        <span class="disabled">Next</span>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
